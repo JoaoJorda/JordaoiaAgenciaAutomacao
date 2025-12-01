@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JordãoIA - Agentes de IA, bots e sites inteligentes para automatizar atendimentos e aumentar suas vendas.">
+    <meta name="author" content="JordãoIA">
+    <meta name="facebook-domain-verification" content="s1n446ao414emrl1rka8g7ma5pe3bm">
+    <title>Automação de Atendimento com IA: Agentes, Bots e Sites - JordãoIA</title>
+    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?"&l="+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NVR4N9P4');</script>
+    <!-- End Google Tag Manager -->
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SVF03NSE0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4SVF03NSE0');
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {}
+        }
+      }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="JordãoIA">
+    <meta property="og:description" content="Agentes de IA, bots e sites inteligentes para automatizar atendimentos e escalar vendas.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="/favicon.svg">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NVR4N9P4"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+            <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-black bg-opacity-80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-white font-bold text-xl">JordaoIA</a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#sobre" class="text-gray-300 hover:text-white transition-colors">Sobre</a>
+                    <a href="#beneficios" class="text-gray-300 hover:text-white transition-colors">Beneficios</a>
+                    <a href="#como-funciona" class="text-gray-300 hover:text-white transition-colors">Como funciona</a>
+                    <a href="#casos-uso" class="text-gray-300 hover:text-white transition-colors">Casos de uso</a>
+                    <a href="#contato" class="text-gray-300 hover:text-white transition-colors">Contato</a>
+                    <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg transition-colors">
+                        Quero automatizar meu atendimento
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
+                <a href="#sobre" class="block text-gray-300 hover:text-white py-2 transition-colors">Sobre</a>
+                <a href="#beneficios" class="block text-gray-300 hover:text-white py-2 transition-colors">Beneficios</a>
+                <a href="#como-funciona" class="block text-gray-300 hover:text-white py-2 transition-colors">Como funciona</a>
+                <a href="#casos-uso" class="block text-gray-300 hover:text-white py-2 transition-colors">Casos de uso</a>
+                <a href="#contato" class="block text-gray-300 hover:text-white py-2 transition-colors">Contato</a>
+                <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="block text-center bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg transition-colors">
+                    Quero automatizar meu atendimento
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center bg-black bg-opacity-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0" style="background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0); background-size: 40px 40px;"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Automação de Atendimento com IA: Agentes, bots e sites que vendem por você 24h.
+            </h1>
+            <p class="text-xl text-gray-300 mb-8">
+                A JordãoIA conecta Inteligência Artificial, automações e WhatsApp para automatizar seu atendimento, qualificar leads e escalar suas vendas.
+            </p>
+            <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors">
+                Quero colocar a IA para trabalhar por mim
+            </a>
+        </div>
+    </section>
+    
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 bg-black">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4"> Agência Especializada em Automação de Atendimento com IA</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+            </div>
+            <p class="text-lg text-gray-300 leading-relaxed">
+                A JordãoIA é uma agência especializada em <strong>agentes de IA, bots inteligentes e sites com Inteligência Artificial focados em resultado</strong>. 
+                Construímos atendimentos completos no WhatsApp, fluxos de automação e páginas que convertem, integrando tudo com ferramentas como n8n, CRMs, bancos de dados e plataformas de anúncios. 
+                Nosso foco é simples: <strong>fazer a tecnologia trabalhar por você</strong>, automatizando o atendimento, qualificando leads, organizando dados e deixando seu time livre para o que realmente importa — vender, atender melhor e crescer com previsibilidade.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Benefícios Section -->
+    <section id="beneficios" class="py-20 bg-gray-950">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Benefícios que transformam seu atendimento</h2>
+                <p class="text-gray-400">Veja como a JordãoIA ajuda seu negócio no dia a dia.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Atendimento 24/7 no WhatsApp</h3>
+                    <p class="text-gray-400 mb-4">Seus clientes podem falar com sua empresa a qualquer hora, e o agente de IA responde de forma rápida, organizada e alinhada com o tom da sua marca.</p>
+                    <p class="text-sm text-gray-500 mb-4">Sem um agente de IA, você perde mensagens, deixa leads esfriarem e depende sempre de alguém online para responder.</p>
+                    <p class="text-sm text-green-400">✓ Respostas imediatas, histórico organizado e nenhum lead esquecido no WhatsApp.</p>
+                </div>
+                
+                <!-- Benefício 2 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Leads qualificados automaticamente</h3>
+                    <p class="text-gray-400 mb-4">O agente de IA faz perguntas estratégicas, entende o momento do cliente e já classifica quem está pronto para comprar ou precisa de nutrição.</p>
+                    <p class="text-sm text-gray-500 mb-4">Sem qualificação automática, seu time perde tempo com curiosos e não foca em quem realmente está pronto para fechar.</p>
+                    <p class="text-sm text-green-400">✓ Vendas mais rápidas porque seu time fala primeiro com os leads mais quentes.</p>
+                </div>
+                
+                <!-- Benefício 3 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Funis e agendamentos no automático</h3>
+                    <p class="text-gray-400 mb-4">Montamos fluxos completos para agendar horários, enviar lembretes, confirmar presença e nutrir o cliente antes da reunião ou atendimento.</p>
+                    <p class="text-sm text-gray-500 mb-4">Fazer tudo isso manualmente gera erros, esquecimentos e clientes perdidos no meio do caminho.</p>
+                    <p class="text-sm text-green-400">✓ Mais agendas cheias, menos faltas e processos rodando sem você precisar acompanhar tudo na mão.</p>
+                </div>
+                
+                <!-- Benefício 4 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Dashboards e métricas em tempo real</h3>
+                    <p class="text-gray-400 mb-4">Conectamos seus bots e agentes de IA a dashboards claros, mostrando conversas, agendamentos, leads, satisfação e oportunidades.</p>
+                    <p class="text-sm text-gray-500 mb-4">Sem dados organizados, você não sabe o que está funcionando nem onde está perdendo dinheiro.</p>
+                    <p class="text-sm text-green-400">✓ Decisões guiadas por dados e não por achismo.</p>
+                </div>
+                
+                <!-- Benefício 5 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Integração com suas ferramentas</h3>
+                    <p class="text-gray-400 mb-4">Integramos seus atendimentos com CRM, planilhas, NocoDB, sistemas internos e outros para que tudo fique registrado automaticamente.</p>
+                    <p class="text-sm text-gray-500 mb-4">Copiar e colar informações entre sistemas é demorado, cansativo e cheio de risco de erro.</p>
+                    <p class="text-sm text-green-400">✓ Menos retrabalho e um fluxo de dados limpo, pronto para uso pelo time.</p>
+                </div>
+                
+                <!-- Benefício 6 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Experiência premium para o cliente</h3>
+                    <p class="text-gray-400 mb-4">Com agentes de IA bem treinados, seu cliente sente que fala com uma marca organizada, moderna e atenciosa desde o primeiro contato.</p>
+                    <p class="text-sm text-gray-500 mb-4">Respostas demoradas, confusas ou desencontradas fazem o cliente desistir em segundos.</p>
+                    <p class="text-sm text-green-400">✓ Uma jornada fluida da primeira mensagem até o fechamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Como Funciona Section -->
+    <section id="como-funciona" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Como a JordãoIA funciona na prática</h2>
+                <p class="text-gray-400">Em 3 passos, tiramos suas ideias do papel e colocamos a IA para rodar no seu negócio.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Passo 1 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6 text-white font-bold text-2xl">
+                        1
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Diagnóstico e estratégia</h3>
+                    <p class="text-gray-400">
+                        Entendemos seu negócio, funil, ofertas e realidade de atendimento. A partir disso, desenhamos o melhor fluxo de automação, agente de IA e/ou site para você.
+                    </p>
+                </div>
+                
+                <!-- Passo 2 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6 text-white font-bold text-2xl">
+                        2
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Construção do agente, bot ou site</h3>
+                    <p class="text-gray-400">
+                        Implementamos o agente de IA no WhatsApp, bots, integrações e, se necessário, o site com IA. Tudo alinhado com a linguagem e o fluxo comercial da sua marca.
+                    </p>
+                </div>
+                
+                <!-- Passo 3 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6 text-white font-bold text-2xl">
+                        3
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Acompanhamento e otimização</h3>
+                    <p class="text-gray-400">
+                        Depois de colocar no ar, acompanhamos os resultados e ajustamos mensagens, fluxos e integrações para que a cada semana seu agente esteja mais inteligente e eficiente.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors">
+                    Quero comecar meu projeto com IA
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Casos de Uso Section -->
+    <section id="casos-uso" class="py-20 bg-gray-950">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Casos de Uso da JordãoIA: Onde a Automação com IA se Aplica</h2>
+                <p class="text-gray-400">Onde a JordãoIA entra no seu dia a dia.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Caso 1 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Atendimento inicial no WhatsApp</h3>
+                    <p class="text-gray-400">Receba todos os leads em um único número, com um agente de IA que responde rápido, faz as primeiras perguntas e encaminha para o time certo.</p>
+                </div>
+                
+                <!-- Caso 2 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Agendamento de serviços e reuniões</h3>
+                    <p class="text-gray-400">Agendas preenchidas automaticamente, com confirmações, lembretes e reenvio de mensagem para quem não respondeu.</p>
+                </div>
+                
+                <!-- Caso 3 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Funis de lançamento e infoprodutos</h3>
+                    <p class="text-gray-400">Bots que aquecem a audiência, respondem dúvidas frequentes, encaminham para páginas de venda e capturam feedbacks.</p>
+                </div>
+                
+                <!-- Caso 4 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Suporte ao cliente pós-venda</h3>
+                    <p class="text-gray-400">Atendimento para dúvidas, garantia, acompanhamento e pesquisas de satisfação — sem sobrecarregar sua equipe.</p>
+                </div>
+                
+                <!-- Caso 5 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Captura e organização de leads</h3>
+                    <p class="text-gray-400">Integração com Instagram, Facebook e outras fontes para que todo lead vá direto para o WhatsApp, CRM ou banco de dados.</p>
+                </div>
+                
+                <!-- Caso 6 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 hover:border-blue-500 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Onboarding e treinamentos internos com IA</h3>
+                    <p class="text-gray-400">Agentes que orientam colaboradores, respondem dúvidas sobre processos e ajudam no dia a dia da equipe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Benefícios Exclusivos Section -->
+    <section class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Soluções de Automação com IA Pensadas para o Seu Negócio</h2>
+                <p class="text-gray-400">Da primeira mensagem até o fechamento, com IA trabalhando a seu favor.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <h3 class="text-2xl font-bold text-white mb-4">Agente JordãoIA no WhatsApp</h3>
+                    <p class="text-gray-400">
+                        Um agente de IA desenhado sob medida para o seu negócio, pronto para atender, qualificar, agendar e registrar tudo automaticamente — 24 horas por dia.
+                    </p>
+                </div>
+                
+                <!-- Benefício 2 -->
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <h3 class="text-2xl font-bold text-white mb-4">Implementação ponta a ponta</h3>
+                    <p class="text-gray-400">
+                        Não entregamos só a tecnologia: cuidamos do fluxo, da mensagem, das integrações e do acompanhamento para que você tenha um sistema realmente rodando, não apenas “um bot”.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-950">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">FAQ: Tire Suas Dúvidas sobre a Automação com a JordãoIA</h2>
+                <p class="text-gray-400">Tire suas dúvidas sobre como a JordãoIA pode ajudar seu negócio.</p>
+            </div>
+            
+            <div class="space-y-6">
+                <!-- FAQ 1 -->
+                <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                    <button class="w-full text-left flex justify-between items-center faq-toggle">
+                        <h3 class="text-lg font-bold text-white">Como funciona, na prática, um agente de IA da JordãoIA?</h3>
+                        <span class="text-blue-500 text-2xl">+</span>
+                    </button>
+                    <p class="text-gray-400 mt-4 hidden faq-content">
+                        Nós desenhamos o fluxo de conversa, conectamos com o WhatsApp e com as ferramentas que você já usa e treinamos a IA com as informações do seu negócio. 
+                        A partir daí, o agente consegue responder clientes, qualificar leads, agendar e registrar dados de forma automática, seguindo o tom da sua marca.
+                    </p>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                    <button class="w-full text-left flex justify-between items-center faq-toggle">
+                        <h3 class="text-lg font-bold text-white">Serve para pequenos negócios ou só para empresas grandes?</h3>
+                        <span class="text-blue-500 text-2xl">+</span>
+                    </button>
+                    <p class="text-gray-400 mt-4 hidden faq-content">
+                        Serve para ambos. Muitos dos nossos projetos são para negócios locais, prestadores de serviço e infoprodutores que querem vender mais sem precisar aumentar a equipe toda hora.
+                    </p>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                    <button class="w-full text-left flex justify-between items-center faq-toggle">
+                        <h3 class="text-lg font-bold text-white">Em quanto tempo meu agente de IA fica pronto?</h3>
+                        <span class="text-blue-500 text-2xl">+</span>
+                    </button>
+                    <p class="text-gray-400 mt-4 hidden faq-content">
+                        Depende da complexidade do projeto, mas em muitos casos é possível ter um MVP funcional em poucas semanas, já atendendo clientes reais e sendo ajustado em cima dos resultados.
+                    </p>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                    <button class="w-full text-left flex justify-between items-center faq-toggle">
+                        <h3 class="text-lg font-bold text-white">Preciso entender de tecnologia para usar?</h3>
+                        <span class="text-blue-500 text-2xl">+</span>
+                    </button>
+                    <p class="text-gray-400 mt-4 hidden faq-content">
+                        Não. Você continua usando WhatsApp, sua ferramenta de agenda ou CRM normalmente. 
+                        A JordãoIA cuida da parte técnica e deixa tudo pronto para seu time apenas aproveitar o sistema rodando.
+                    </p>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="bg-gray-900 p-6 rounded-lg border border-gray-800">
+                    <button class="w-full text-left flex justify-between items-center faq-toggle">
+                        <h3 class="text-lg font-bold text-white">E se eu quiser ajustar mensagens ou fluxo depois?</h3>
+                        <span class="text-blue-500 text-2xl">+</span>
+                    </button>
+                    <p class="text-gray-400 mt-4 hidden faq-content">
+                        Faz parte do processo. Depois da entrega, podemos seguir em um modelo de acompanhamento para ir otimizando mensagens, fluxos e integrações conforme os resultados aparecem, deixando a IA cada vez mais afinada com seu negócio.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    <!-- Contato Section -->
+    <!-- <section id="contato" class="py-20 bg-black">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">Fale com a JordaoIA</h2>
+                <p class="text-gray-400">Escolha o canal que preferir para falar com nosso time e avancar com seu projeto.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <h3 class="text-xl font-bold text-white mb-3">WhatsApp</h3>
+                    <p class="text-gray-400 mb-6">Atendimento rapido para duvidas, propostas e proximos passos.</p>
+                    <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="inline-block w-full text-center bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg transition-colors">
+                        Falar no WhatsApp
+                    </a>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <h3 class="text-xl font-bold text-white mb-3">E-mail</h3>
+                    <p class="text-gray-400 mb-6">Envie detalhes do seu projeto ou solicite uma proposta formal.</p>
+                    <a href="mailto:contato@jordaoia.com" class="inline-block w-full text-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg transition-colors">
+                        contato@jordaoia.com
+                    </a>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-lg border border-gray-800">
+                    <h3 class="text-xl font-bold text-white mb-3">Agenda um papo</h3>
+                    <p class="text-gray-400 mb-6">Conte seu contexto e vamos desenhar o fluxo ideal de automacao para voce.</p>
+                    <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="inline-block w-full text-center bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg transition-colors">
+                        Quero agendar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-950" id="contato">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Pronto para colocar a IA para trabalhar no seu lugar?</h2>
+            <p class="text-xl text-gray-400 mb-8">
+                Se você sente que está perdendo tempo com tarefas repetitivas, respondendo as mesmas perguntas e deixando leads esfriarem, a JordãoIA pode mudar esse cenário. 
+                Vamos construir juntos um agente de IA, bot ou site que realmente ajude seu negócio a vender mais e atender melhor.
+            </p>
+            <a href="https://wa.me/553191186806?text=Quero%20saber%20mais%20sobre%20os%20agentes%20de%20IA%20da%20JordaoIA" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors">
+                Falar com a JordaoIA agora
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-bold mb-4">JordãoIA</h3>
+                    <p class="text-gray-400 text-sm">Agentes de IA, bots e sites inteligentes para negócios reais.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Produto</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#sobre" class="text-gray-400 hover:text-white transition-colors">Sobre</a></li>
+                        <li><a href="#beneficios" class="text-gray-400 hover:text-white transition-colors">Benefícios</a></li>
+                        <li><a href="#como-funciona" class="text-gray-400 hover:text-white transition-colors">Como funciona</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="politica-de-privacidade.html" class="text-gray-400 hover:text-white transition-colors">Politica de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contato</h4>
+                    <p class="text-gray-400 text-sm">
+                        <a href="mailto:agenciajordaoia@gmail.com" class="hover:text-white transition-colors">
+                            agenciajordaoia@gmail.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+            
+            <hr class="my-6 border-gray-800">
+            
+            <div class="text-center text-slate-500">
+                <p>© 2025 JordãoIA. Todos os direitos reservados.</p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-2">
+                    <p class="text-sm">JOÃO JORDÃO | JordãoIA</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
